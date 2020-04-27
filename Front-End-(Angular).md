@@ -1,4 +1,11 @@
-# Initial Setup for S3 Buckets
+# Structure
+
+### Backend
+Maven project built on EC2 instance using Jenkins, hosted on Tomcat 8 Server.
+### Frontend 
+Compiled Angular files stored on S3 with Web Hosting.  Angular talks to hosted built Maven Project.
+
+## Initial Setup for S3 Buckets
 ### Properties
 ***
 * Static Website Hosting  
@@ -10,8 +17,4 @@
 Must enable public to use permissions
 * Bucket Policy
   * add public read permissions (code in S3 docs somewhere)
-
-## STRUCTURE
-Backend: Maven project built on EC2 instance using Jenkins, hosted on Tomcat 8 Server.
-Frontend: Compiled Angular files stored on S3 with Web Hosting.  Angular talks to hosted built Maven Project.
 
