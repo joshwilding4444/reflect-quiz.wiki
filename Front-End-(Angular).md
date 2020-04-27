@@ -7,13 +7,11 @@ Compiled Angular files stored on S3 with Web Hosting.  Angular talks to hosted b
 
 ## Initial Setup for S3 Buckets
 ### Properties
-***
 * Static Website Hosting  
   * Use this bucket to host a website
     * (Index Document) - index.html
       * Save
 ### Permissions
-***
 Must enable public to use permissions
 * Bucket Policy
   * add public read permissions (code in S3 docs somewhere)
