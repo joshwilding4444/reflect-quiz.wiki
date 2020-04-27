@@ -18,3 +18,6 @@ Must enable public to use permissions
 * Bucket Policy
   * add public read permissions (code in S3 docs somewhere)
 
+## Allowing CORS
+[S3](https://docs.aws.amazon.com/AmazonS3/latest/dev/cors.html)
+
