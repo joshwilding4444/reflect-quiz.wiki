@@ -1,8 +1,6 @@
 # Initial Setup for S3 Buckets
-Within Pr
-Properties
+### Properties
 ***
- 
 * Static Website Hosting  
   * Use this bucket to host a website
     * (Index Document) - index.html
