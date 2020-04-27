@@ -1,7 +1,7 @@
 # Initial Setup for S3 Buckets
 S3 Buckets: 
 AngularProject/dist/AngularProject
-Properties -> Static Website Hosting -> Use this bucket to host a website -> 
+> Properties -> Static Website Hosting -> Use this bucket to host a website -> 
      (Index Document) - index.html
       Save
 Must enable public to use permissions
