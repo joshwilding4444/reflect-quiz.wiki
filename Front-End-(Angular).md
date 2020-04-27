@@ -1,6 +1,8 @@
 # Initial Setup for S3 Buckets
-### AngularProject/dist/AngularProject
-Properties 
+Within Pr
+Properties
+***
+ 
 * Static Website Hosting  
   * Use this bucket to host a website
     * (Index Document) - index.html
