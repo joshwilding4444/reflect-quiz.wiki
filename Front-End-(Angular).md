@@ -29,5 +29,7 @@ Create a new Jenkins pipeline that takes github branch and automatically uploads
 ## Allowing CORS
 [S3](https://docs.aws.amazon.com/AmazonS3/latest/dev/cors.html)
 
+## Angular Workflow
+[Workflow]()
 
 
