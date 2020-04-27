@@ -4,7 +4,8 @@ Properties
 * Static Website Hosting  
   * Use this bucket to host a website
     * (Index Document) - index.html
-      * Save *
+      * Save
+
 Must enable public to use permissions
 * Permissions
   * Bucket Policy
