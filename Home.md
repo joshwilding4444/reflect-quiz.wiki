@@ -1,3 +1,3 @@
-** [Front End](https://github.com/joshwilding4444/reflect-quiz/wiki/Front-End-(Angular)) **
+**[Front End](https://github.com/joshwilding4444/reflect-quiz/wiki/Front-End-(Angular))**
 
-** [Back End](https://github.com/joshwilding4444/reflect-quiz/wiki/Backend) **
+**[Back End](https://github.com/joshwilding4444/reflect-quiz/wiki/Backend)**
